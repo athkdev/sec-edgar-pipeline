@@ -37,6 +37,6 @@ def transform_sec_data():
 
     return final_records
 
-if __name__ == '__main__':
-    final_records = transform_sec_data()
-    print(final_records)
+# if __name__ == '__main__':
+#     final_records = transform_sec_data()
+#     print(final_records)
