@@ -31,6 +31,8 @@ def transform_sec_data():
                     "value": entry.get('val'),
                     "end_date": entry.get('end'),
                     "form": entry.get('form'),
+                    'accn': entry.get('accn'),
+                    'cik': os.getenv('CIK_NUMBER'),
                 }
 
                 final_records.append(record)

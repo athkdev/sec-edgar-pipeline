@@ -1,0 +1,9 @@
+pyproject.toml
+sec_edgar_pipeline.egg-info/PKG-INFO
+sec_edgar_pipeline.egg-info/SOURCES.txt
+sec_edgar_pipeline.egg-info/dependency_links.txt
+sec_edgar_pipeline.egg-info/requires.txt
+sec_edgar_pipeline.egg-info/top_level.txt
+sql/__init__.py
+sql/queries.py
+src/__init__.py
