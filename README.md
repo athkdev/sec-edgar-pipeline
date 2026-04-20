@@ -32,15 +32,15 @@ cp .env.example .env
 
 ## Configuration
 
-| Variable | Purpose |
-|----------|---------|
-| `USER_AGENT` | HTTP `User-Agent` for SEC requests. Must identify you (name and contact) per [SEC fair access](https://www.sec.gov/os/webmaster-faq#code-support). |
-| `CIK_NUMBER` | Company CIK (zero-padded string as stored in filings, e.g. `0001086888`). |
-| `COMPANY_NAME` | Display name stored in `companies`. |
-| `INDUSTRY` | Optional industry string for `companies`. |
-| `COUNTRY` | Country for `companies` (required column in schema). |
-| `CURRENCY` | Default currency metadata for `companies` (defaults to `USD` in DDL if omitted). |
-| `DB_CONNECTION_STRING` | PostgreSQL URL, e.g. `postgresql://user:pass@localhost:5432/dbname`. |
+| Variable               | Purpose                                                                                                                                            |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `USER_AGENT`           | HTTP `User-Agent` for SEC requests. Must identify you (name and contact) per [SEC fair access](https://www.sec.gov/os/webmaster-faq#code-support). |
+| `CIK_NUMBER`           | Company CIK (zero-padded string as stored in filings, e.g. `0001086888`).                                                                          |
+| `COMPANY_NAME`         | Display name stored in `companies`.                                                                                                                |
+| `INDUSTRY`             | Optional industry string for `companies`.                                                                                                          |
+| `COUNTRY`              | Country for `companies` (required column in schema).                                                                                               |
+| `CURRENCY`             | Default currency metadata for `companies` (defaults to `USD` in DDL if omitted).                                                                   |
+| `DB_CONNECTION_STRING` | PostgreSQL URL, e.g. `postgresql://user:pass@localhost:5432/dbname`.                                                                               |
 
 ## Usage
 
@@ -79,7 +79,3 @@ The transformer is **opinionated** for demonstration:
 - Units: **`CAD`** only
 
 Companies using other taxonomies, units, or tags will need code or configuration changes in `src/transform/transform_sec_data.py`.
-
-## License
-
-Add a license if you distribute this project publicly.
