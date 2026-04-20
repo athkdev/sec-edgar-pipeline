@@ -1,0 +1,4 @@
+s3-bucket/
+venv/
+.env*
+!.env.example
